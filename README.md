@@ -14,7 +14,7 @@ Variables, condicionales, loops, arrays, manejo básico de excepciones.
 | Ejercicio | Tema | Estado |
 |---|---|---|
 | `ClasificadorNumeros.java` | Condicionales (`if/else`, `switch`) | ✅ Completado |
-
+| `AnalizadorVentas.java` | Loops (`for`, `while`), arrays, acumuladores | ✅ Completado |
 ### ⬜ Fase 2 — Programación Orientada a Objetos
 Encapsulación, herencia, clases abstractas, polimorfismo.
 
